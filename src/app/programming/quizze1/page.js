@@ -3,18 +3,33 @@ import { useState } from 'react';
 import Link from 'next/link';
 
 export default function QuizOne() {
-  const questions = [
-    {
-      q: "ما هي الكلمة المحجوزة لتعريف دالة في JavaScript؟",
-      options: ["var", "function", "let", "const"],
-      answer: "function"
-    },
-    {
-      q: "أي دالة تُرجع قيمة مما يلي؟",
-      options: ["return x;", "get x;", "send x;", "out x;"],
-      answer: "return x;"
-    }
-  ];
+const questions = [
+  {
+    q: "ما هي الكلمة المحجوزة لتعريف دالة في JavaScript؟",
+    options: ["var", "function", "let", "const"],
+    answer: "function"
+  },
+  {
+    q: "أي دالة تُرجع قيمة مما يلي؟",
+    options: ["return x;", "get x;", "send x;", "out x;"],
+    answer: "return x;"
+  },
+  {
+    q: "ما اسم الجزء الذي يحتوي على أوامر الدالة؟",
+    options: ["parameters", "arguments", "body", "name"],
+    answer: "body"
+  },
+  {
+    q: "ما هي القيم التي يتم تمريرها إلى الدالة عند استدعائها؟",
+    options: ["parameters", "arguments", "variables", "constants"],
+    answer: "arguments"
+  },
+  {
+    q: "ما هو اسم الدالة في الكود التالي: function sum(a, b) {} ؟",
+    options: ["function", "sum", "a", "b"],
+    answer: "sum"
+  }
+];
 
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [score, setScore] = useState(0);

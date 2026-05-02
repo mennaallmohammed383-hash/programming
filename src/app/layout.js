@@ -57,7 +57,7 @@ export default function RootLayout({ children }) {
             <div className="flex justify-center space-x-reverse space-x-6 mb-4">
               <Link href="/programming/functions" className="hover:underline text-sm">شرح المفهوم</Link>
               <Link href="/programming/impfunction" className="hover:underline text-sm">أهمية الدوال</Link>
-              <Link href="/programming/quizze1" className="hover:underline text-sm">الاختبارات</Link>
+              <Link href="/programming/quizzeall" className="hover:underline text-sm">الاختبارات</Link>
             </div>
             <p className="text-xs">جميع الحقوق محفوظة - مشروع الموقع التعليمي 2026</p>
           </div>

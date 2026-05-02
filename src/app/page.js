@@ -3,19 +3,12 @@ import Link from 'next/link';
 export default function LandingPage() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-blue-50 to-white text-gray-800" dir="rtl">
-      {/* Navbar البسيط */}
-      <nav className="p-6 flex justify-between items-center max-w-6xl mx-auto">
-        <div className="text-2xl font-bold text-blue-600">منصة تعلّم</div>
-        <Link href="/programming" className="bg-blue-600 text-white px-6 py-2 rounded-full hover:bg-blue-700 transition shadow-md">
-          ابدأ الآن
-        </Link>
-      </nav>
-
       {/* Hero Section قسم الترحيب */}
       <main className="max-w-6xl mx-auto px-6 py-20 flex flex-col items-center text-center">
         <h1 className="text-5xl md:text-6xl font-black mb-6 leading-tight">
           احترف البرمجة <br />
           <span className="text-blue-600">بأسلوب تفاعلي ممتع</span>
+          أسم المعلمة/منة الله محمد صلاح
         </h1>
         
         <p className="text-xl text-gray-600 mb-10 max-w-2xl leading-relaxed">
@@ -48,11 +41,6 @@ export default function LandingPage() {
           </button>
         </Link>
       </main>
-
-      {/* Footer */}
-      <footer className="py-10 border-t border-gray-100 text-center text-gray-400">
-        <p>© 2026 منصة تعلّم البرمجة التفاعلية</p>
-      </footer>
     </div>
   );
 }
